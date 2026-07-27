@@ -1,0 +1,105 @@
+=<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Registration</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Registration Information</legend>
+
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    required
+                >
+            </p>
+
+            <p>
+                <label for="email">Email:</label><br>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                >
+            </p>
+
+            <p>
+                <label for="courselevel">Course Level:</label><br>
+                <select
+                    id="courselevel"
+                    name="courselevel"
+                    required
+                >
+                    <option value="">-- Select Course Level --</option>
+                    <option value="1st">First Year</option>
+                    <option value="2nd">Second Year</option>
+                    <option value="3rd">Third Year</option>
+                    <option value="4th">Fourth Year</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="comments">Comments:</label><br>
+                <textarea
+                    id="comments"
+                    name="comments"
+                    rows="5"
+                    cols="40"
+                ></textarea>
+            </p>
+
+            <button type="submit">Register</button>
+
+        </fieldset>
+
+    </form>
+
+    <hr>
+
+    <table border="1">
+
+        <caption>Student Grading Schedule</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Subject</th>
+                <th scope="col">Instructor</th>
+                <th scope="col">Schedule</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Web Development</td>
+                <td>Mr. Santos</td>
+                <td>Monday</td>
+            </tr>
+
+            <tr>
+                <td>Database Systems</td>
+                <td>Ms. Cruz</td>
+                <td>Wednesday</td>
+            </tr>
+
+            <tr>
+                <td>Computer Networks</td>
+                <td>Mr. Garcia</td>
+                <td>Friday</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+</body>
+</html>
