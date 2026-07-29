@@ -1,0 +1,200 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#006400;
+    color:white;
+    padding:15px 30px;
+}
+
+.logo{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+    background:transparent;
+    padding:5px;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#0b4f1c;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+/* MAIN LAYOUT */
+
+.container{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+/* HOME HERO */
+
+.hero{
+    flex:3;
+    height:600px;
+    background:
+    linear-gradient(rgba(0,80,0,.55), rgba(0,80,0,.55)),
+    url("images/ndkc-home.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:10px;
+    color:white;
+    text-align:center;
+}
+
+.hero-content{
+    width:80%;
+}
+
+.hero h1{
+    font-size:55px;
+    margin:10px 0;
+}
+
+.hero h2{
+    font-size:28px;
+    letter-spacing:3px;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#d4af37;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#006400;
+}
+
+/* SIDEBAR */
+
+aside{
+    flex:1;
+    background:#ffffff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+aside h3{
+    text-align:center;
+    color:#006400;
+}
+
+/* ABOUT & SCHEDULE */
+
+.page{
+    width:90%;
+    margin:20px auto;
+    padding:20px;
+    background:#e8f5e9;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.page h2,
+.page h3{
+    color:#006400;
+    text-align:center;
+    border-bottom:2px solid #d4af37;
+    padding-bottom:8px;
+}
+
+.page p,
+.page li{
+    font-size:17px;
+    line-height:1.8;
+}
+
+.page ul{
+    margin-left:25px;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+}
+
+table, th, td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#006400;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f5fff5;
+}
+
+tr:hover{
+    background:#fff8dc;
+}
+
+/* FOOTER */
+
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+footer a:hover{
+    color:#FFD700;
+}
